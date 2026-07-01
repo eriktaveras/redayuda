@@ -7,10 +7,10 @@
     <meta name="description" content="Mapa de centros de acopio, donación, hospitales y recursos del índice humanitario.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="/static/tw-config.js"></script>
+    <!-- Leaflet auto-hospedado (resiste bloqueos de unpkg en Venezuela) -->
+    <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+    <script src="/static/vendor/leaflet/leaflet.js"></script>
+    <link rel="stylesheet" href="/static/tw.css?v=1">
     <link rel="stylesheet" href="/static/app.css?v=tw4">
     <link rel="icon" href="/static/assets/favicon.png" type="image/png">
   </head>
@@ -30,6 +30,8 @@
       <form id="mapForm" class="mt-4 flex flex-wrap items-center gap-2" novalidate>
         <input id="mapQuery" type="search" autocomplete="off" placeholder="Filtrar por texto…"
                class="w-56 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/30">
+        <input id="mapCity" type="search" autocomplete="off" placeholder="Filtrar por zona/ciudad…"
+               class="w-52 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-brand focus:ring-2 focus:ring-brand/30">
         <div id="mapChips" class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por tipo"></div>
       </form>
 
